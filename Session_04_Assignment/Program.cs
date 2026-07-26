@@ -37,25 +37,26 @@ internal class Program
 
         #region question 5
         int pages = 464;
-        Console.WriteLine("Book: " + title + ", pages: " + pages);
+        Console.WriteLine("Book: " + title + ", pages: " + pages); //concatenation
         Console.WriteLine("=======================");
         #endregion
 
         #region question 6
-        Console.WriteLine($"Book: {title}, pages: {pages}");
+        Console.WriteLine($"Book: {title}, pages: {pages}"); //interpolation
         Console.WriteLine("=======================");
         #endregion
 
         #region question 7
-        Console.WriteLine(string.Format("Book: {0}, pages: {1}", title, pages));
+        Console.WriteLine(string.Format("Book: {0}, pages: {1}", title, pages)); //string.Format()
         Console.WriteLine("=======================");
         #endregion
 
         #region question 8
-
+        int? pages2 = null;
+        Console.WriteLine(pages2 ?? 0);
         Console.WriteLine("=======================");
         #endregion
-
+        
         #region question 9
 
         Console.WriteLine("=======================");
