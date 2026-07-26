@@ -53,10 +53,10 @@ internal class Program
 
         #region question 8
         int? pages2 = null;
-        Console.WriteLine(pages2 ?? 0);
+        Console.WriteLine($"pages2 = {pages2 ?? 0}");
         Console.WriteLine("=======================");
         #endregion
-        
+
         #region question 9
         string? author = null;
         Console.WriteLine($"Length : {author?.Length ?? 0}");
@@ -64,7 +64,8 @@ internal class Program
         #endregion
 
         #region question 10
-
+        double[] prices = { 25.5, 40, 33.75 };
+        Console.WriteLine($"Second item in prices = {prices[1]}");
         Console.WriteLine("=======================");
         #endregion
 
