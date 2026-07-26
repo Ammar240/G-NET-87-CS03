@@ -58,7 +58,8 @@ internal class Program
         #endregion
         
         #region question 9
-
+        string? author = null;
+        Console.WriteLine($"Length : {author?.Length ?? 0}");
         Console.WriteLine("=======================");
         #endregion
 
