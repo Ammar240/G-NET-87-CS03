@@ -1,4 +1,6 @@
-﻿namespace Session_04_Assignment;
+﻿using System.Text;
+
+namespace Session_04_Assignment;
 
 internal class Program
 {
@@ -19,7 +21,11 @@ internal class Program
         #endregion
 
         #region question 3
-        
+        StringBuilder sb = new StringBuilder();
+        sb.Append("Book List");
+        sb.AppendLine();
+        sb.Append("-Updated");
+        Console.WriteLine(sb.ToString());
         Console.WriteLine("=======================");
         #endregion
 
