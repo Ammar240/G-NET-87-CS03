@@ -47,7 +47,7 @@ internal class Program
         #endregion
 
         #region question 7
-
+        Console.WriteLine(string.Format("Book: {0}, pages: {1}", title, pages));
         Console.WriteLine("=======================");
         #endregion
 
