@@ -16,7 +16,7 @@ internal class Program
         #region question 2
         string str1 = "Clean Code";
         string str2 = str1;
-        Console.WriteLine($"Are str1 , str2 the same? -> {ReferenceEquals(str1,str2)}");
+        Console.WriteLine($"Are str1 , str2 the same? -> {ReferenceEquals(str1, str2)}");
         Console.WriteLine("=======================");
         #endregion
 
@@ -36,35 +36,36 @@ internal class Program
         #endregion
 
         #region question 5
-        
+        int pages = 464;
+        Console.WriteLine("Book: " + title + ", pages: " + pages);
         Console.WriteLine("=======================");
         #endregion
 
         #region question 6
-        
+
         Console.WriteLine("=======================");
         #endregion
 
         #region question 7
-        
+
         Console.WriteLine("=======================");
         #endregion
 
         #region question 8
-        
+
         Console.WriteLine("=======================");
         #endregion
 
         #region question 9
-        
+
         Console.WriteLine("=======================");
         #endregion
 
         #region question 10
-        
+
         Console.WriteLine("=======================");
         #endregion
 
-       
+
     }
 }
