@@ -30,7 +30,8 @@ internal class Program
         #endregion
 
         #region question 4
-        
+        sb.Replace("Book List", "Library");
+        Console.WriteLine(sb.ToString());
         Console.WriteLine("=======================");
         #endregion
 
