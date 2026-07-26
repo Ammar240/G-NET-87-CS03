@@ -42,7 +42,7 @@ internal class Program
         #endregion
 
         #region question 6
-
+        Console.WriteLine($"Book: {title}, pages: {pages}");
         Console.WriteLine("=======================");
         #endregion
 
