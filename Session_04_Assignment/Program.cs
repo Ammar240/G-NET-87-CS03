@@ -4,7 +4,11 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            #region question 1
+            string title = "clean code";
+            string upperTitle = title.ToUpper();
+            Console.WriteLine($"title: {title} \nUpperTitle: {upperTitle}");
+            #endregion
         }
     }
 }
