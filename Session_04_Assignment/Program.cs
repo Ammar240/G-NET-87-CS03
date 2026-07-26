@@ -1,14 +1,63 @@
-﻿namespace Session_04_Assignment
+﻿namespace Session_04_Assignment;
+
+internal class Program
 {
-    internal class Program
+    static void Main(string[] args)
     {
-        static void Main(string[] args)
-        {
-            #region question 1
-            string title = "clean code";
-            string upperTitle = title.ToUpper();
-            Console.WriteLine($"title: {title} \nUpperTitle: {upperTitle}");
-            #endregion
-        }
+        #region question 1
+        string title = "clean code";
+        string upperTitle = title.ToUpper();
+        Console.WriteLine($"title: {title} \nUpperTitle: {upperTitle}");
+        Console.WriteLine("=======================");
+        #endregion
+
+        #region question 2
+        string str1 = "Clean Code";
+        string str2 = str1;
+        Console.WriteLine($"Are str1 , str2 the same? -> {ReferenceEquals(str1,str2)}");
+        Console.WriteLine("=======================");
+        #endregion
+
+        #region question 3
+        
+        Console.WriteLine("=======================");
+        #endregion
+
+        #region question 4
+        
+        Console.WriteLine("=======================");
+        #endregion
+
+        #region question 5
+        
+        Console.WriteLine("=======================");
+        #endregion
+
+        #region question 6
+        
+        Console.WriteLine("=======================");
+        #endregion
+
+        #region question 7
+        
+        Console.WriteLine("=======================");
+        #endregion
+
+        #region question 8
+        
+        Console.WriteLine("=======================");
+        #endregion
+
+        #region question 9
+        
+        Console.WriteLine("=======================");
+        #endregion
+
+        #region question 10
+        
+        Console.WriteLine("=======================");
+        #endregion
+
+       
     }
 }
